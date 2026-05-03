@@ -1,0 +1,26 @@
+[
+  {
+    "component_id": "RDBMS_01",
+    "component_type": "RDBMS",
+    "message": "Database connection timeout",
+    "metadata": {"host": "db-primary", "region": "ap-south-1"}
+  },
+  {
+    "component_id": "RDBMS_01",
+    "component_type": "RDBMS",
+    "message": "Connection pool exhausted",
+    "metadata": {"host": "db-primary", "region": "ap-south-1"}
+  },
+  {
+    "component_id": "CACHE_CLUSTER_01",
+    "component_type": "CACHE",
+    "message": "Cache node not responding",
+    "metadata": {"host": "cache-node-3"}
+  },
+  {
+    "component_id": "MCP_HOST_01",
+    "component_type": "MCP",
+    "message": "MCP host unreachable",
+    "metadata": {"host": "mcp-host-01"}
+  }
+]
